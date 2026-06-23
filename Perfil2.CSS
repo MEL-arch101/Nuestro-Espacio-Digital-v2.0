@@ -1,0 +1,259 @@
+
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f3edff;
+display:flex;
+}
+
+/*BARRA LATERAL */
+.sidebar{
+width:250px;
+height:100vh;
+position:fixed;
+background:linear-gradient(180deg,#9d55df,#d49cff);
+padding:35px 20px;
+color:white;
+}
+
+
+.logo{
+font-size:30px;
+font-weight:bold;
+margin-bottom:45px;
+}
+
+
+.menu a{
+display:block;
+padding:15px;
+margin:12px 0;
+border-radius:20px;
+font-size:17px;
+color:white;
+text-decoration:none;
+background:transparent;
+transition:background 0.3s;
+}
+
+
+.menu a:hover{
+background:white;
+color:#8035d3;
+}
+
+
+.menu .activo{
+background:white;
+color:#8035d3;
+}
+
+/* BOTÓN INICIO */
+.btn-inicio {
+  display: block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #9d55df, #d49cff);
+  color: white;
+  border-radius: 25px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-inicio:hover {
+  background: linear-gradient(90deg, #8035d3, #b982ff);
+}
+
+
+/* CONTENIDO */
+.main{
+margin-left:250px;
+padding:30px;
+width:100%;
+}
+
+
+
+.header{
+height:80px;
+background:white;
+border-radius:25px;
+display:flex;
+align-items:center;
+padding:25px;
+font-size:30px;
+font-weight:bold;
+color:#7b35ce;
+}
+
+
+/* PERFIL */
+.perfil{
+margin-top:25px;
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:25px;
+}
+
+
+
+.card{
+background:white;
+border-radius:30px;
+padding:30px;
+box-shadow:0 8px 25px rgba(120,60,160,.15);
+}
+
+
+
+.usuario{
+display:flex;
+align-items:center;
+gap:35px;
+}
+
+
+
+
+/* FOTO DE PERFIL */
+.foto{
+width:140px;
+height:140px;
+border-radius:50%;
+background-image:url('imagenes/FotodeNury.png');
+background-size:cover;
+background-position:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.nombre{
+font-size:32px;
+color:#7d32cf;
+margin-bottom:20px;
+}
+
+
+.dato{
+font-size:17px;
+color:#555;
+margin:15px 0;
+}
+
+
+/* SOBRE */
+.sobre{
+  background:linear-gradient(180deg,#8b42d8,#b982ff);
+  color:white;
+  box-shadow: 0 0 25px rgba(139, 66, 216, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sobre:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 35px rgba(139, 66, 216, 0.6);
+}
+
+.sobre div {
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+
+
+.area{
+background:#f1e5ff;
+color:#f7f8f8;
+border-radius:20px;
+padding:20px;
+line-height:1.5;
+}
+
+
+
+
+/* SECCIONES */
+.secciones{
+margin-top:25px;
+display:block;
+}
+
+
+.titulo{
+font-size:24px;
+color:#7d32cf;
+margin-bottom:20px;
+}
+
+.item{
+background:#f1e7ff;
+border-radius:20px;
+padding:25px;
+margin-top:15px;
+line-height:1.5;
+}
+
+/* 📱 Media Queries para pantallas pequeñas */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu a {
+    margin: 5px;
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .perfil {
+    grid-template-columns: 1fr; /* ✅ apila en móvil */
+  }
+
+  .header {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .nombre {
+    font-size: 24px;
+  }
+
+  .foto {
+    width: 100px;
+    height: 100px;
+  }
+ 
+
+}
+
+
+

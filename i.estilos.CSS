@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f7f1ff;
+}
+
+/* PORTADA */
+.hero{
+    min-height:440px;
+    background:linear-gradient(100deg,#c57cff,#f6b8d7);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:45px;
+    letter-spacing:2px;
+    margin-bottom:35px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:white;
+    color:#9b45d6;
+    padding:15px 35px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* EQUIPO */
+.equipo{
+    padding:70px 40px;
+    min-height:500px;
+}
+
+.equipo h2{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:60px;
+    color:#8b30d9;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap; /* ✅ ahora se adaptan */
+}
+
+.card{
+    width:100%;
+    max-width:300px; /* ✅ no pasa de 300px */
+    background:white;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(120,70,150,0.15);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.foto-equipo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-bottom:15px;
+}
+
+.card h3{
+    color:#8b30d9;
+    font-size:22px;
+    margin-bottom:12px;
+}
+
+/* 🔹 Estilo para los botones Ver perfil */
+.ver-perfil {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #9d55df, #d49cff);
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.ver-perfil:hover {
+    background: linear-gradient(90deg, #8035d3, #b982ff);
+}
+
+/* HONOR CODE */
+.honor-code {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  font-style: italic;
+  color: #6a1bb9;
+  font-size: 16px;
+  background: #f0e6ff;
+  border-top: 2px solid #9d55df;
+}
+
+/* 📱 Media Queries para pantallas pequeñas */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .equipo h2 {
+    font-size: 28px;
+  }
+
+  .cards {
+    flex-direction: column; /* ✅ tarjetas apiladas en celular */
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 90%; /* ✅ ocupa casi todo el ancho en móvil */
+  }
+
+  .audio-player {
+  margin-top: 25px;
+  margin-bottom: 50px; /* espacio extra debajo en móvil */
+}
+
+}
+
+.audio-player {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  margin-top: 20px;        /* espacio arriba */
+}
+
+.audio-player audio {
+  width: 300px;            /* ancho del reproductor */
+}
